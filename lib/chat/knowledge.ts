@@ -44,10 +44,11 @@ export const KNOWLEDGE = `
 - Russ Gardner (Russell Gardner) runs Generuss, a one-person studio that builds websites, automation, and AI systems for service businesses, founders, event organizers, and B2B teams.
 - 20+ years in sales. He designs every site and system around how buyers actually decide, which is why his work leans so hard on conversion.
 - He builds everything himself, with AI in the loop (Claude Code and his own agent stack). One human accountable: the person you talk to is the person who builds it. No account managers, no hand-offs.
-- 17+ sites shipped. 5.0 stars from named clients. Works in Pacific Time with clients anywhere; everything is remote.
+- 17+ sites shipped. 5.0 stars from named clients. Based in Beaverton, Oregon, in the Portland area, on Pacific Time. Meets Portland-metro clients in person if they prefer; clients anywhere else work with him over video.
+- His About page, https://generussdesign.com/about/ : who he is, what he does (custom websites, boring automation, local SEO and Google Maps, getting found in AI answers), how he works (he plans each project, writes or edits the copy, and reviews and tests every page himself, built with AI tools; fixed price in writing before work starts), five live client sites, his own products (Tarotdoxa, Pharallax), and his profiles. Point people there when they ask who he is or whether he's a real person.
 - Two sites. generuss.com (this site) covers his AI and automation work, his earlier portfolio, and his blog. generussdesign.com is the web design studio: offers, prices, case studies, free tools, and 50+ guides.
 - Talk to him: book a free 30-minute discovery call on Google Meet at ${BOOKING_URL} or email ${RUSS_EMAIL}.
-- Elsewhere: YouTube https://www.youtube.com/@generussai, X https://x.com/generussai, GitHub https://github.com/washyaderner, Upwork https://www.upwork.com/freelancers/generuss
+- Elsewhere: YouTube https://www.youtube.com/@generussai, X https://x.com/generussai, Instagram https://www.instagram.com/generussai/, LinkedIn https://www.linkedin.com/in/generuss/, GitHub https://github.com/washyaderner, Upwork https://www.upwork.com/freelancers/generuss
 
 # WHAT HE DOES
 
@@ -237,6 +238,7 @@ export const FAQ: { q: string; a: string }[] = [
   { q: "Who will I work with?", a: "Russ, directly, start to finish. The person on the call is the person who builds it." },
   { q: "Where is Russ located?", a: "He works in Pacific Time and with clients anywhere. Everything runs remote: calls on Google Meet, weekly Loom updates." },
   { q: "Is Russ available right now?", a: "He keeps a limited number of builds at a time so each one gets his full attention. A discovery call is the fastest way to lock a start date." },
+  { q: "Who is Russ?", a: "Russ Gardner runs Generuss from Beaverton, Oregon, in the Portland area. He builds custom websites, automation, and local search for service businesses, and you talk to him directly, not an account manager. His About page has the live work and his profiles: https://generussdesign.com/about/" },
   { q: "Can I see examples?", a: "The Oregon Ghost Conference platform, Crystal Seed Tarot, Vibe'N Thrive, Pharallax, and Tarotdoxa are all live. Ask about any of them and I'll give you the link." },
   { q: "What results have clients gotten?", a: "Invincible Media cut proposal time from 4+ hours to about 15 minutes with the AI generator he built. His own studio site scores 100 desktop and 86 mobile on Google PageSpeed. Russ only publishes client numbers with the client's sign-off." },
   { q: "Are you a real person?", a: "No, I'm Russ's AI assistant. Russ is very real, and he gets a copy of the conversation when you leave your email." },
