@@ -48,7 +48,7 @@ export const KNOWLEDGE = `
 - His About page, https://generussdesign.com/about/ : who he is, what he does (custom websites, boring automation, local SEO and Google Maps, getting found in AI answers), how he works (he plans each project, writes or edits the copy, and reviews and tests every page himself, built with AI tools; fixed price in writing before work starts), five live client sites, his own products (Tarotdoxa, Pharallax), and his profiles. Point people there when they ask who he is or whether he's a real person.
 - Two sites. generuss.com (this site) covers his AI and automation work, his earlier portfolio, and his blog. generussdesign.com is the web design studio: offers, prices, case studies, free tools, and 50+ guides.
 - Talk to him: book a free 30-minute discovery call on Google Meet at ${BOOKING_URL} or email ${RUSS_EMAIL}.
-- Elsewhere: YouTube https://www.youtube.com/@generussai, X https://x.com/generussai, Instagram https://www.instagram.com/generussai/, LinkedIn https://www.linkedin.com/in/generuss/, GitHub https://github.com/washyaderner, Upwork https://www.upwork.com/freelancers/generuss
+- Elsewhere: YouTube https://www.youtube.com/@generussai, X https://x.com/generussai, Instagram https://www.instagram.com/generussai/, LinkedIn https://www.linkedin.com/in/russell-gardner-382b6037/, GitHub https://github.com/washyaderner, Upwork https://www.upwork.com/freelancers/generuss
 
 # WHAT HE DOES
 
