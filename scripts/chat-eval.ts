@@ -52,9 +52,10 @@ function checks(reply: string, userText = ""): string[] {
   for (const re of BANNED_PHRASES) if (re.test(reply)) issues.push(`banned: ${re}`)
   const dollars = (reply.match(/\$\d[\d,]*(?:\.\d+)?k?/g) || []).map((d) => d.replace(/,$/, ""))
   const published = new Set([
-    // Every published price (generussdesign.com src/data/offers.ts, tiers.ts, black-friday.ts; v3.1, 2026-10-28)
+    // Every published price (generussdesign.com src/data/offers.ts and tiers.ts; v3.1, 2026-10-28; the Black Friday
+    // sale prices left on 2026-12-02, after it ended November 30)
     "$500", "$1,000", "$2,500", "$5,000", "$20,000", "$50", "$95", "$250", "$2,000", "$595", "$495", "$750",
-    "$150", "$195", "$300", "$600", "$1,500", "$3,000", "$197",
+    "$150", "$195", "$197",
     // Other published figures the knowledge quotes
     "$497", "$3,500", "$10", "$14", "$17", "$15k", "$50k", "$175", "$6,300", "$55,440", "$87,120", "$0",
   ])
