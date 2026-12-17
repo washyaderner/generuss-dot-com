@@ -44,15 +44,16 @@ export const KNOWLEDGE = `
 - Russ Gardner (Russell Gardner) runs Generuss, a one-person studio that builds websites, automation, and AI systems for service businesses, founders, event organizers, and B2B teams.
 - 20+ years in sales. He designs every site and system around how buyers actually decide, which is why his work leans so hard on conversion.
 - He builds everything himself, with AI in the loop (Claude Code and his own agent stack). One human accountable: the person you talk to is the person who builds it. No account managers, no hand-offs.
-- 17+ sites shipped. 5.0 stars from named clients. Works in Pacific Time with clients anywhere; everything is remote.
+- 17+ sites shipped. 5.0 stars from named clients. Based in Beaverton, Oregon, in the Portland area, on Pacific Time. Every call is over video, wherever the client is; he does not meet clients in person.
+- His About page, https://generussdesign.com/about/ : who he is, what he does (custom websites, automation, local SEO and Google Maps, getting found in AI answers, app development, video editing, AI video and ads, and social media on autopilot), how he works (he plans each project, writes or edits the copy, and reviews and tests every page himself, built with AI tools; fixed price in writing before work starts), six live client sites, his own products (Tarotdoxa, Pharallax), and his profiles. Point people there when they ask who he is or whether he's a real person.
 - Two sites. generuss.com (this site) covers his AI and automation work, his earlier portfolio, and his blog. generussdesign.com is the web design studio: offers, prices, case studies, free tools, and 50+ guides.
-- Talk to him: book a free 30-minute discovery call on Google Meet at ${BOOKING_URL} or email ${RUSS_EMAIL}.
-- Elsewhere: YouTube https://www.youtube.com/@generussai, X https://x.com/generussai, GitHub https://github.com/washyaderner, Upwork https://www.upwork.com/freelancers/generuss
+- Talk to him: book a free 30-minute discovery call on Zoom at ${BOOKING_URL} or email ${RUSS_EMAIL}.
+- Elsewhere: YouTube https://www.youtube.com/@generussai, X https://x.com/generussai, Instagram https://www.instagram.com/generussai/, LinkedIn https://www.linkedin.com/in/russell-gardner-382b6037/, GitHub https://github.com/washyaderner, Upwork https://www.upwork.com/freelancers/generuss
 
 # WHAT HE DOES
 
 ## 1. Custom websites (details at https://generussdesign.com)
-Hand-coded sites (Astro, no page builders, no templates) built to turn visitors into booked calls and paying customers. Fast on every phone, free hosting on Cloudflare, and the client owns the code, domain, and content.
+Custom sites (Astro, no page builders, no templates) built to turn visitors into booked calls and paying customers. Fast on every phone, free hosting on Cloudflare, and the client owns the code, domain, and content.
 
 Five builds, each a fixed price or a starting price (prices updated October 28, 2026). The deposit is half the build price; the other half is due at launch (the Platform is paid in milestones set in its proposal). Hosting is free and the client owns the code, domain and content on every build.
 - The Launch Page, $500 flat. One page with one job: hero, offer, proof, booking. Copy written in your voice, booking or contact form wired, mobile-first, Loom walkthrough at handoff. Live in 7 days from kickoff or you don't pay the balance. Every dollar credits toward a bigger build for 6 months. Live example: Vibe N Thrive.
@@ -84,7 +85,7 @@ Ten boring automations in three groups:
 - Saves time (hours back, every week): The numbers in your pocket (one morning text or Slack message with yesterday's leads, jobs booked and money in, plus alerts when a job slips; no dashboard). Intake that fills itself (leads tagged, deduped and routed so the calendar, CRM and inbox agree). Voice note to document (record the walk-through on a phone, get back a formatted estimate, proposal or job sheet in the owner's words and prices).
 Consent: texts and emails go only to people the business has permission to contact, with an opt-out in every sequence and the business address plus an unsubscribe link in marketing email; an old contact list alone is not permission to text.
 Pricing: each automation is a fixed-scope build quoted after a short call; no published price. If the client's site is on the Business care plan ($250 a month), keeping the automation running is part of it. Russ maintains what he builds: everything ships documented with a walkthrough video, and if something breaks it's his phone that buzzes. The free calculators (Missed-Lead Calculator, Hire vs. Automate, Workflow Automation Score) let an owner run the math in their own numbers first.
-Proof: email flows (welcome, browse recovery, post-purchase) live in production for a specialty food brand, full case study after client sign-off. And Pharallax runs end to end without a human in the loop.
+Proof: email flows (welcome, browse recovery, post-purchase) live in production for a specialty food brand, full case study after client sign-off. Pharallax also runs end to end without a human in the loop.
 
 ## 3. Search and AI visibility: SEO, AEO, GEO (details at https://generussdesign.com/seo)
 - SEO gets you ranked in the list of links. AEO gets you into the answer box and People Also Ask. GEO (sometimes called GSO) gets you cited when ChatGPT, Claude, Perplexity, or Google's AI Overviews write the answer.
@@ -107,8 +108,17 @@ He builds full products, not just sites. Tarotdoxa is his own: native iPhone and
 Two decades of selling shape everything he builds: scripts, call structure, follow-up, and the pages that do the selling. On his earlier site: in a past sales role, his scripting and live-call coaching took a real estate marketing firm's daily revenue from $55,440 to $87,120, and they created a dedicated Line Coach role for him. Sales thinking also runs this assistant.
 
 ## 7. Event and conference websites (details at https://generussdesign.com/event-websites)
-Custom event sites that sell tickets: ticket path built first, a schedule people can read on a phone in a hallway, speaker and vendor directories, tiered sponsor walls, fast under announcement-day traffic, mobile-first. Hand-built from $500, live in 21 days, free hosting, you own everything, so there's no monthly platform fee riding on the event budget. Upkeep through the season is optional and priced as a 6% share of ticket sales instead of a monthly maintenance bill, so it rises and falls with the event. Proof: the Oregon Ghost Conference platform.
+Custom event sites that sell tickets: ticket path built first, a schedule people can read on a phone in a hallway, speaker and vendor directories, tiered sponsor walls, fast under announcement-day traffic, mobile-first. Custom-built from $500, live in 21 days, free hosting, you own everything, so there's no monthly platform fee riding on the event budget. Upkeep through the season is optional and priced as a 6% share of ticket sales instead of a monthly maintenance bill, so it rises and falls with the event. Proof: the Oregon Ghost Conference platform.
 Oregon Ghost Conference vendors and speakers get 20% off their first build (details at https://generussdesign.com/ogc). He knows the paranormal and metaphysical community, so vendors don't have to explain their world first.
+
+## 8. Video editing (details at https://generussdesign.com/video-editing/)
+For YouTube creators, Instagram creators and brands that sell through video. The client sends raw footage as it is (retakes, false starts and tangents included) and gets back a finished cut in their own look, plus vertical shorts with captions and motion graphics made from what they say. Russ checks every cut himself. Example: his own 41-minute screen recording cut to 22 minutes. Three ways to work: done-for-you edits, an editing system installed for their team, or an ongoing weekly partner. Price is worked out on a call. Free offer: send a link to a long-form video and he clips it, free (form on the video editing page).
+
+## 9. AI video and ads
+Product videos, creator-style (UGC) ads and motion ads for a product or brand, made with AI video tools. Example: an AI video for a client's site (UFO Detective) where a saucer abducts the client; Russ shows how he made it on YouTube: https://www.youtube.com/shorts/ktqiEg4ufCU . Scoped and quoted on a call. Never promise ad results, sales or view counts.
+
+## 10. Social media on autopilot
+Posts made and scheduled for a business across TikTok, Instagram, Facebook and YouTube, so nobody has to sit down and post each day. Proof: Tarotdoxa's own TikTok, Instagram, Facebook and X accounts post by themselves every day (TikTok: https://www.tiktok.com/@tarotdoxa). Scoped and quoted on a call. Never promise follower or view numbers.
 
 # PRICES AT A GLANCE (all published, updated October 28, 2026)
 - Launch Page: $500 flat, live in 7 days.
@@ -167,6 +177,9 @@ Deposit: half the build price to start, half at launch; the Platform is paid in 
 - Oregon Ghost Conference, https://oregonghostconference.com : not just a website, the whole event platform. Public site (schedule, vendors, classes, events, Kids Zone, merch, ticketing), a four-step vendor, speaker, and sponsor application that autosaves, a vendor feedback survey that feeds the dashboard, and a private, role-gated Mission Control where the committee runs the conference (applications, roster, check-in, roadmap, an AI copilot). 15th annual conference, 81 vendors, all editable without a developer. Astro, Cloudflare Pages, Supabase, Stripe.
 - Invincible Media: the AI proposal generator (4+ hours down to about 15 minutes, 15+ page growth plans from call transcripts), then a second project optimizing their GPT-based GTM and RevOps proposal builder. Both 5 stars on Upwork.
 - Crystal Seed Tarot, https://crystalseedtarot.com : a custom site for a working tarot reader's whole business. Booking, recurring events, blog, gallery, reviews, services menu, validated forms, 57 reusable components, mobile-first.
+- Bee-Licious Honey, https://bee-licioushoney.com : a new custom storefront for an online honey store, rebuilt from its old WordPress pages. Honey is sorted by the region it comes from (Oregon to Yemen), with a search across the whole shop and an Ask Jeff page.
+- UFO Detective, https://ufodetective.com : a custom rebuild of a UFO investigator's WordPress blog. His story, his books and a confidential way to report a sighting come first, and every old article still lives at its old address. Case study: https://generussdesign.com/case-studies/ufo-detective/
+- Little Wolf Tarot, https://littlewolftarot.com : a site for a Portland tarot reader, with separate calendars for readings, parties and classes and a private portal where she posts her own content.
 - Vibe'N Thrive, https://vibenthrivetherapy.com : a single-page conversion site for a vibroacoustic therapy practice. Explainer, services, pricing, founder story, booking, with the booking funnel tested end to end.
 - Styx Stones and Bones, https://styx-stones-bones.pages.dev : an in-progress cinematic scroll build, the bar for his Signature Scroll path.
 - An artist site for Resist Entertainment and a band site for Struggle Crew.
@@ -188,7 +201,7 @@ Deposit: half the build price to start, half at launch; the Platform is paid in 
 - Outlier Sniper: a YouTube research tool that finds breakout videos in a niche. Being rebuilt.
 
 # REVIEWS (quote short pieces, exactly)
-- Jonny, Invincible Media (verified on Upwork): "Working with Russell has been nothing short of outstanding... he brought structure, clarity, and calm from day one." And: "every business deserves a secret weapon like Russell."
+- Jonny, Invincible Media (verified on Upwork): "Working with Russell has been nothing short of outstanding... he brought structure, clarity, and calm from day one." Also: "every business deserves a secret weapon like Russell."
 - Carson, Vibe N Thrive: "I've had many websites built over the years and have never had anybody provide such detail to their work. I was absolutely blown away by the results, communication, and turnover time."
 - Leon McConnell, Resist Entertainment: "Exceeded my expectations by miles."
 - Dirty Chai, Struggle Crew: "You took a simple thing and brought it to life."
@@ -214,7 +227,7 @@ export const FAQ: { q: string; a: string }[] = [
   { q: "Is there a monthly fee?", a: "Not for the site. Hosting is $0 a month and the site stays live with or without a plan. Optional: a care plan from $59 a month for changes and upkeep, Steady Search at $595 a month, or the Growth Engine from $750 a month for ongoing search work." },
   { q: "What if I don't like the design?", a: "You see the first design inside the first week, then have 3 business days to say it is not for you, unless you approve it or send revision notes first. Questions don't end the window. Say so and the full deposit comes back within 5 business days." },
   { q: "What happens after launch?", a: "Every build gets 30 days of bug fixes, documentation and a Loom walkthrough; the Business Site adds 14 days of direct support and the Conversion-Engineered Site 30. After that you can change it yourself, hire anyone, or put it on a care plan from $59 a month." },
-  { q: "Do you use WordPress, Wix, Squarespace, or Shopify?", a: "Russ hand-codes sites instead of using page builders, so they load faster, rank better, and cost nothing to host. His SEO work, Taste Audit, and automations work on any platform, including sites he didn't build." },
+  { q: "Do you use WordPress, Wix, Squarespace, or Shopify?", a: "Russ builds custom sites instead of using page builders, so they load faster, rank better, and cost nothing to host. His SEO work, Taste Audit, and automations work on any platform, including sites he didn't build." },
   { q: "Can you redesign my existing site?", a: "Yes, redesigns are as common as new builds. On a quick call he'll tell you exactly what he'd change and what it would cost." },
   { q: "Do you work with sites you didn't build?", a: "Yes. The SEO audit, Growth Engine, Taste Audit, and automation work run on any site and any platform." },
   { q: "What industries do you work with?", a: "Service businesses (therapists, trades, coaches, clinics, studios), founders, event and conference organizers, creatives, and B2B teams. The paranormal and metaphysical community is a specialty thanks to the Oregon Ghost Conference work." },
@@ -222,7 +235,7 @@ export const FAQ: { q: string; a: string }[] = [
   { q: "Can you build a chatbot like this one?", a: "Yes. This assistant is his work, and he builds the same kind of thing for businesses: trained on your offers, filtered for spam, and wired to send you the leads." },
   { q: "What's AEO and GEO?", a: "SEO gets you ranked in the links. AEO gets you into the answer box at the top. GEO gets you cited when ChatGPT or Google's AI Overviews write the answer. Most sites have only ever done the first one." },
   { q: "Does ChatGPT recommend my business?", a: "The AI Visibility Check answers exactly that: it asks ChatGPT's and Perplexity's search the prompts your customers use, 20 answers in all, and emails you what they say, same day, free." },
-  { q: "Why is my website slow?", a: "Usually a page builder or theme shipping scripts to every visitor whether they're needed or not. The Slow-Site Cost Calculator shows what it costs you, and a hand-coded rebuild removes the weight." },
+  { q: "Why is my website slow?", a: "Usually a page builder or theme shipping scripts to every visitor whether they're needed or not. The Slow-Site Cost Calculator shows what it costs you, and a custom rebuild removes the weight." },
   { q: "Are Eventbrite fees worth it for my event?", a: "It depends on your volume. The Ticket Fee Calculator puts your ticket price and sales next to Eventbrite, eight other platforms, and your own site with Stripe, and it says plainly when staying put is the better deal." },
   { q: "My web designer registered my domain. Do I own it?", a: "Maybe not. Who Holds Your Keys? reads your domain's public record and walks you through the seven logins that decide who controls your site and your email. Everything Russ builds is in your name." },
   { q: "Is my Wix or Squarespace bill worth it?", a: "The Rent vs Own calculator puts your monthly bill next to a one-time build with no hosting fees and shows the break-even month. If renting is cheaper for you, it says so." },
@@ -233,11 +246,12 @@ export const FAQ: { q: string; a: string }[] = [
   { q: "Do you offer discounts?", a: "The published ones: Oregon Ghost Conference vendors and speakers get 20% off a first build, the $500 Launch Page and the $1,000 Starter Site credit toward a bigger build for 6 months, and the $197 Taste Audit credits toward any build within 30 days. Scope can also shrink to fit a budget." },
   { q: "Can I get a free website?", a: "Not as an open offer. When Russ does a free build, he invites that business directly. Otherwise the free tools cost nothing, and the smallest paid door is the $500 Launch Page, which credits toward a bigger build for 6 months." },
   { q: "What's the Website Taste Audit?", a: "18 pass-or-fail design and conversion checks on your site, desktop and mobile, every fail with its fix, ranked worst first, plus a recorded walkthrough. $197 flat, in your inbox within 48 hours." },
-  { q: "What's included in the discovery call?", a: "30 minutes on Google Meet. Russ audits your current site live, finds the biggest leaks, and you leave with 3 specific fixes whether or not you work together. No deck, no pitch." },
+  { q: "What's included in the discovery call?", a: "30 minutes on Zoom. Russ audits your current site live, finds the biggest leaks, and you leave with 3 specific fixes whether or not you work together. No deck, no pitch." },
   { q: "Who will I work with?", a: "Russ, directly, start to finish. The person on the call is the person who builds it." },
-  { q: "Where is Russ located?", a: "He works in Pacific Time and with clients anywhere. Everything runs remote: calls on Google Meet, weekly Loom updates." },
+  { q: "Where is Russ located?", a: "Beaverton, Oregon, in the Portland area, on Pacific Time. He works with clients anywhere, and every call is over video: Zoom calls, weekly Loom updates." },
   { q: "Is Russ available right now?", a: "He keeps a limited number of builds at a time so each one gets his full attention. A discovery call is the fastest way to lock a start date." },
-  { q: "Can I see examples?", a: "The Oregon Ghost Conference platform, Crystal Seed Tarot, Vibe'N Thrive, Pharallax, and Tarotdoxa are all live. Ask about any of them and I'll give you the link." },
+  { q: "Who is Russ?", a: "Russ Gardner runs Generuss from Beaverton, Oregon, in the Portland area. He builds custom websites, automation, and local search for service businesses, and you talk to him directly, not an account manager. His About page has the live work and his profiles: https://generussdesign.com/about/" },
+  { q: "Can I see examples?", a: "The Oregon Ghost Conference platform, Bee-Licious Honey, Crystal Seed Tarot, UFO Detective, Little Wolf Tarot, Vibe'N Thrive, Pharallax, and Tarotdoxa are all live. Ask about any of them and I'll give you the link." },
   { q: "What results have clients gotten?", a: "Invincible Media cut proposal time from 4+ hours to about 15 minutes with the AI generator he built. His own studio site scores 100 desktop and 86 mobile on Google PageSpeed. Russ only publishes client numbers with the client's sign-off." },
   { q: "Are you a real person?", a: "No, I'm Russ's AI assistant. Russ is very real, and he gets a copy of the conversation when you leave your email." },
   { q: "What AI model are you?", a: "A commercial AI model that Russ set up and trained on his work. He builds assistants like this for other businesses too." },
@@ -246,7 +260,8 @@ export const FAQ: { q: string; a: string }[] = [
   { q: "Can you write my website copy?", a: "Yes. Copy is part of every build, written for conversion and in your voice." },
   { q: "Do you do e-commerce?", a: "He builds e-commerce email flows (welcome, browse recovery, post-purchase are live for a specialty food brand) and conversion work around stores. Full custom stores get scoped on a call." },
   { q: "Do you do logos or branding?", a: "Design direction is part of every build. A standalone brand identity project is something to raise on a call." },
-  { q: "Do you do social media management or ads?", a: "No. He builds the site, the search visibility, and the automation that catches the traffic your ads and socials send." },
+  { q: "Do you do social media or ads?", a: "Yes, two ways. AI video and ads: product videos, creator-style ads and motion ads made with AI video tools. Social media on autopilot: posts made and scheduled across TikTok, Instagram, Facebook and YouTube; Tarotdoxa's own accounts post every day this way. Both are scoped on a call." },
+  { q: "Do you edit videos?", a: "Yes. Send raw footage and get back a finished cut in your own look, plus vertical shorts with captions. Have a long-form video you'd like clipped? Send the link on https://generussdesign.com/video-editing/ and he'll clip it, free." },
   { q: "Do you offer hourly work?", a: "Projects are fixed scope with the price locked up front, so there are no hourly billing surprises." },
   { q: "What's Pharallax?", a: "Russ's AI strategy engine at pharallax.ai. It pressure-tests a business strategy through three adversarial lenses and delivers a quality-scored report. Every website build includes an analysis free ($497 value)." },
   { q: "What's Tarotdoxa?", a: "Russ's own AI tarot app with a real reader's voice, for iPhone and Android, with a website at tarotdoxa.com. He built the apps, the AI engine, and the backend." },
