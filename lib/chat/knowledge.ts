@@ -47,7 +47,7 @@ export const KNOWLEDGE = `
 - 17+ sites shipped. 5.0 stars from named clients. Based in Beaverton, Oregon, in the Portland area, on Pacific Time. Every call is over video, wherever the client is; he does not meet clients in person.
 - His About page, https://generussdesign.com/about/ : who he is, what he does (custom websites, automation, local SEO and Google Maps, getting found in AI answers, app development, video editing, AI video and ads, and social media on autopilot), how he works (he plans each project, writes or edits the copy, and reviews and tests every page himself, built with AI tools; fixed price in writing before work starts), six live client sites, his own products (Tarotdoxa, Pharallax), and his profiles. Point people there when they ask who he is or whether he's a real person.
 - Two sites. generuss.com (this site) covers his AI and automation work, his earlier portfolio, and his blog. generussdesign.com is the web design studio: offers, prices, case studies, free tools, and 50+ guides.
-- Talk to him: book a free 30-minute discovery call on Google Meet at ${BOOKING_URL} or email ${RUSS_EMAIL}.
+- Talk to him: book a free 30-minute discovery call on Zoom at ${BOOKING_URL} or email ${RUSS_EMAIL}.
 - Elsewhere: YouTube https://www.youtube.com/@generussai, X https://x.com/generussai, Instagram https://www.instagram.com/generussai/, LinkedIn https://www.linkedin.com/in/russell-gardner-382b6037/, GitHub https://github.com/washyaderner, Upwork https://www.upwork.com/freelancers/generuss
 
 # WHAT HE DOES
@@ -246,9 +246,9 @@ export const FAQ: { q: string; a: string }[] = [
   { q: "Do you offer discounts?", a: "The published ones: Oregon Ghost Conference vendors and speakers get 20% off a first build, the $500 Launch Page and the $1,000 Starter Site credit toward a bigger build for 6 months, and the $197 Taste Audit credits toward any build within 30 days. Scope can also shrink to fit a budget." },
   { q: "Can I get a free website?", a: "Not as an open offer. When Russ does a free build, he invites that business directly. Otherwise the free tools cost nothing, and the smallest paid door is the $500 Launch Page, which credits toward a bigger build for 6 months." },
   { q: "What's the Website Taste Audit?", a: "18 pass-or-fail design and conversion checks on your site, desktop and mobile, every fail with its fix, ranked worst first, plus a recorded walkthrough. $197 flat, in your inbox within 48 hours." },
-  { q: "What's included in the discovery call?", a: "30 minutes on Google Meet. Russ audits your current site live, finds the biggest leaks, and you leave with 3 specific fixes whether or not you work together. No deck, no pitch." },
+  { q: "What's included in the discovery call?", a: "30 minutes on Zoom. Russ audits your current site live, finds the biggest leaks, and you leave with 3 specific fixes whether or not you work together. No deck, no pitch." },
   { q: "Who will I work with?", a: "Russ, directly, start to finish. The person on the call is the person who builds it." },
-  { q: "Where is Russ located?", a: "He works in Pacific Time and with clients anywhere. Everything runs remote: calls on Google Meet, weekly Loom updates." },
+  { q: "Where is Russ located?", a: "Beaverton, Oregon, in the Portland area, on Pacific Time. He works with clients anywhere, and every call is over video: Zoom calls, weekly Loom updates." },
   { q: "Is Russ available right now?", a: "He keeps a limited number of builds at a time so each one gets his full attention. A discovery call is the fastest way to lock a start date." },
   { q: "Who is Russ?", a: "Russ Gardner runs Generuss from Beaverton, Oregon, in the Portland area. He builds custom websites, automation, and local search for service businesses, and you talk to him directly, not an account manager. His About page has the live work and his profiles: https://generussdesign.com/about/" },
   { q: "Can I see examples?", a: "The Oregon Ghost Conference platform, Bee-Licious Honey, Crystal Seed Tarot, UFO Detective, Little Wolf Tarot, Vibe'N Thrive, Pharallax, and Tarotdoxa are all live. Ask about any of them and I'll give you the link." },
